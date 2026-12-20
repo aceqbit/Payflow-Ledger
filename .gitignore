@@ -8,3 +8,6 @@ perf/target/
 *.log
 perf/results/
 docs/results.tmp
+
+CLAUDE.md
+.claude/
